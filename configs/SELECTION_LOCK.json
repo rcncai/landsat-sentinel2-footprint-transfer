@@ -1,0 +1,83 @@
+{
+  "utc": "2026-12-06T08:39:15.541410+00:00",
+  "method": "path_only",
+  "registered_protocol": "853abcc4bb6535b6e658ea8e1d6048e3ab3505064a4524eaf5cebfe526313e47",
+  "ratio_difference": {
+    "estimate": -8.778416937431665e-07,
+    "lower": -1.4861221052223149e-05,
+    "upper": 1.3912037723974765e-05
+  },
+  "simple_alternatives": [
+    {
+      "control": "companion_only",
+      "gain": 0.0017961347175524192,
+      "lo": 0.0012106052219920224,
+      "hi": 0.0023570349935369875,
+      "criterion_0.0002": "superior"
+    },
+    {
+      "control": "native_only",
+      "gain": 6.645778473737769e-05,
+      "lo": -0.00014785407303456128,
+      "hi": 0.00027544918590987765,
+      "criterion_0.0002": "inconclusive"
+    },
+    {
+      "control": "no_B08_detail",
+      "gain": 0.00021722723512750353,
+      "lo": 0.00011062624405606005,
+      "hi": 0.0003124195357505221,
+      "criterion_0.0002": "inconclusive"
+    }
+  ],
+  "optics_medians": {
+    "jag_20231025_00": {
+      "additive_HP": 0.0032519870457523,
+      "bilinear": 0.0124374038092918,
+      "coarse_area": 0.00987012718587755,
+      "cubic": 0.01018559282538355,
+      "local_regression": 0.00305877719656525,
+      "parent_SFIM": 0.0031330680941988502,
+      "ratio": 0.0031330680942007003
+    },
+    "jag_20231105_00": {
+      "additive_HP": 0.0006387732026968,
+      "bilinear": 0.00281949743397605,
+      "coarse_area": 0.0021021301476453,
+      "cubic": 0.0019674247491683,
+      "local_regression": 0.0006230195155888,
+      "parent_SFIM": 0.0006145480612087,
+      "ratio": 0.0006145480612087
+    },
+    "jag_20231116_00": {
+      "additive_HP": 0.00054243429329125,
+      "bilinear": 0.0021351396307236,
+      "coarse_area": 0.00167349832399105,
+      "cubic": 0.00157875857756485,
+      "local_regression": 0.0005430132440240999,
+      "parent_SFIM": 0.0005304280680825,
+      "ratio": 0.0005304280680825
+    },
+    "jag_20231126_02": {
+      "additive_HP": 0.0016631669764781499,
+      "bilinear": 0.005803781023168,
+      "coarse_area": 0.00464055105463685,
+      "cubic": 0.0044735475825436,
+      "local_regression": 0.00160706238858565,
+      "parent_SFIM": 0.0015965291833547,
+      "ratio": 0.0015965291833547
+    }
+  },
+  "basis": "All 17 previously exposed dates and four measured historical flight fields. No new product or independent physical score has been inspected. Parent-matched SFIM is a computationally interchangeable implementation of the conservative optical ratio on complete aligned parents.",
+  "region_inference": "Sites with an equal vote, 25000 paired hierarchical draws, 3 prespecified simultaneous comparisons. Margins in preliminary protocol.",
+  "code": {
+    "final/strong_product.py": "b2725a838927c0731debc70125f9643fc7ec070d2fa55dff48d53a31b8a5d8d0",
+    "final/strong_flight.py": "781420fbae01a88cba03516fb69a7fa4effc495daea5d966af4ba5b9c06ed7d1",
+    "final/inference.py": "9bb8f0046685c32bd874b64dd9a59abb57469d19bcc025cb1079d0187d28c285",
+    "JAG_Work/code/factorial.py": "7ecad244f65b16ecde0e83c148ce72fdf99aac9862c27678f8e5337fbea752c9",
+    "JAG_Work/code/score_external.py": "093837e556a98df6529fc6ccf4ad6ca8ab08ff24681533c35398af9fc1675b90",
+    "scripts/hls_v6_blend_area_footprint.py": "ef7a50bc9d7c128c1f8cd991f68b74e1df34a8232c2f6aa3567b1fcf5d69e25f",
+    "scripts/hls_v6_joint_sampling.py": "7d47ae1b4dd3ff69537fb1e33c63fad734dd7576151a90669737893c2069300d",
+    "final/strong/blind_satellite_dates.csv": "407e0a22b92d89d55057a4f0ca73ecf66783cad1d46842f178a59da99213a59f"
+  }
+}

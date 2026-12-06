@@ -1,0 +1,33 @@
+cff-version: 1.2.0
+message: Please cite this exact release and the original data providers listed in
+  LICENSE.
+title: Reproducibility package for Matching Sentinel-2 observations to Landsat footprints
+  improves cross-sensor vegetation-index agreement
+type: software
+version: 2026.12.06
+authors:
+- family-names: Cai
+  given-names: Runchen
+  orcid: https://orcid.org/0009-0000-7103-0563
+- family-names: Guan
+  given-names: Xue
+  orcid: https://orcid.org/0000-0002-9208-2220
+- family-names: Guo
+  given-names: Yiyou
+  orcid: https://orcid.org/0000-0002-3497-6939
+- family-names: Lin
+  given-names: Yanbin
+  orcid: https://orcid.org/0009-0007-3326-9953
+- family-names: Chen
+  given-names: Yusi
+  orcid: https://orcid.org/0000-0001-6394-5122
+- family-names: Ye
+  given-names: Yuguang
+  orcid: https://orcid.org/0000-0002-1059-5664
+license: CC-BY-4.0
+identifiers:
+- type: doi
+  value: 10.5281/zenodo.24713338
+  description: Project concept DOI (all versions)
+repository-code: https://github.com/rcncai/landsat-sentinel2-footprint-transfer
+url: https://github.com/rcncai/landsat-sentinel2-footprint-transfer/releases/tag/v2026.12.06

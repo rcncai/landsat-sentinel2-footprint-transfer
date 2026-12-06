@@ -1,0 +1,11 @@
+method_key: B
+stage: original two-region panel and 17 earlier five-region dates
+geometry: one receiving-scale offset on both branches
+native_ratio_inputs: conserved and direct ratios
+calibration_donors_per_test_quadrant: 32
+spatial_buffer_m: 600
+fusion_weights:
+- 0.5
+- 0.5
+implementation: JAG_Work/code/factorial.py and final/strong_product.py
+parameter_source: final/strong/SELECTION_LOCK.json

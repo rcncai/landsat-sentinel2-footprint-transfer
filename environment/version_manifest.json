@@ -1,0 +1,194 @@
+{
+  "python": "3.11.9",
+  "platform_of_reference_run": "Windows x86-64",
+  "packages": [
+    {
+      "package": "ImageIO",
+      "version": "2.38.1"
+    },
+    {
+      "package": "affine",
+      "version": "3.0.1"
+    },
+    {
+      "package": "attrs",
+      "version": "26.1.0"
+    },
+    {
+      "package": "beautifulsoup4",
+      "version": "4.15.0"
+    },
+    {
+      "package": "certifi",
+      "version": "2026.7.22"
+    },
+    {
+      "package": "charset-normalizer",
+      "version": "3.4.9"
+    },
+    {
+      "package": "click",
+      "version": "8.4.2"
+    },
+    {
+      "package": "click-plugins",
+      "version": "1.1.1.2"
+    },
+    {
+      "package": "cligj",
+      "version": "0.7.2"
+    },
+    {
+      "package": "colorama",
+      "version": "0.4.6"
+    },
+    {
+      "package": "contourpy",
+      "version": "1.3.3"
+    },
+    {
+      "package": "cycler",
+      "version": "0.12.1"
+    },
+    {
+      "package": "et_xmlfile",
+      "version": "2.0.0"
+    },
+    {
+      "package": "fonttools",
+      "version": "4.63.0"
+    },
+    {
+      "package": "h5py",
+      "version": "3.16.0"
+    },
+    {
+      "package": "idna",
+      "version": "3.18"
+    },
+    {
+      "package": "joblib",
+      "version": "1.5.3"
+    },
+    {
+      "package": "kiwisolver",
+      "version": "1.5.0"
+    },
+    {
+      "package": "lazy-loader",
+      "version": "0.6"
+    },
+    {
+      "package": "lxml",
+      "version": "6.1.2"
+    },
+    {
+      "package": "matplotlib",
+      "version": "3.11.1"
+    },
+    {
+      "package": "narwhals",
+      "version": "2.24.0"
+    },
+    {
+      "package": "networkx",
+      "version": "3.6.1"
+    },
+    {
+      "package": "numpy",
+      "version": "2.4.6"
+    },
+    {
+      "package": "opencv-python-headless",
+      "version": "5.0.0.93"
+    },
+    {
+      "package": "openpyxl",
+      "version": "3.1.5"
+    },
+    {
+      "package": "packaging",
+      "version": "26.2"
+    },
+    {
+      "package": "pandas",
+      "version": "3.0.5"
+    },
+    {
+      "package": "pillow",
+      "version": "12.3.0"
+    },
+    {
+      "package": "pymupdf",
+      "version": "1.28.2"
+    },
+    {
+      "package": "pyparsing",
+      "version": "3.3.2"
+    },
+    {
+      "package": "pyproj",
+      "version": "3.7.2"
+    },
+    {
+      "package": "python-dateutil",
+      "version": "2.9.0.post0"
+    },
+    {
+      "package": "python-docx",
+      "version": "1.2.0"
+    },
+    {
+      "package": "rasterio",
+      "version": "1.4.4"
+    },
+    {
+      "package": "requests",
+      "version": "2.34.2"
+    },
+    {
+      "package": "scikit-image",
+      "version": "0.26.0"
+    },
+    {
+      "package": "scikit-learn",
+      "version": "1.9.1"
+    },
+    {
+      "package": "scipy",
+      "version": "1.17.1"
+    },
+    {
+      "package": "shapely",
+      "version": "2.2.0"
+    },
+    {
+      "package": "six",
+      "version": "1.17.0"
+    },
+    {
+      "package": "soupsieve",
+      "version": "2.9.1"
+    },
+    {
+      "package": "threadpoolctl",
+      "version": "3.6.0"
+    },
+    {
+      "package": "tifffile",
+      "version": "2026.3.3"
+    },
+    {
+      "package": "typing_extensions",
+      "version": "4.16.0"
+    },
+    {
+      "package": "tzdata",
+      "version": "2026.3"
+    },
+    {
+      "package": "urllib3",
+      "version": "2.7.0"
+    }
+  ]
+}
